@@ -1,0 +1,12 @@
+# 密钥配置，不提交
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
